@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1050" viewBox="0 0 1800 1050">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#425466"/></marker></defs>
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<text x="60" y="75" font-family="Arial" font-size="46" font-weight="700" fill="#172b4d">Sledge DevOps Architecture</text>
+<text x="60" y="112" font-family="Arial" font-size="24" fill="#425466">Terraform  ECS Fargate  Private S3  OIDC deploy  CloudWatch alarm</text>
+<rect x="390" y="560" width="760" height="300" rx="24" fill="none" stroke="#8c4fff" stroke-width="3" stroke-dasharray="10 8"/><text x="420" y="600" font-family="Arial" font-size="24" font-weight="700" fill="#5b3df5">AWS VPC</text>
+<line x1="320" y1="225" x2="430" y2="225" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="375" y="217" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">push image</text>
+<line x1="190" y1="300" x2="190" y2="380" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="190" y="332" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">OIDC</text>
+<line x1="320" y1="455" x2="560" y2="300" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="440" y="369" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">assume</text>
+<line x1="690" y1="695" x2="800" y2="695" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="745" y="687" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">health /health</text>
+<line x1="1100" y1="660" x2="1210" y2="520" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="1155" y="582" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">presigned</text>
+<line x1="1100" y1="730" x2="1210" y2="700" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="1155" y="707" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">secret</text>
+<line x1="950" y1="620" x2="1300" y2="300" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="1125" y="452" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">logs metrics</text>
+<line x1="1480" y1="225" x2="1540" y2="225" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="1510" y="217" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">notify</text>
+<line x1="560" y1="300" x2="950" y2="695" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="755" y="489" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">deploy</text>
+<line x1="950" y1="300" x2="950" y2="620" stroke="#425466" stroke-width="3" marker-end="url(#a)"/>
+<text x="950" y="452" text-anchor="middle" font-family="Arial" font-size="18" fill="#425466">least privilege</text>
+<rect x="60" y="150" width="260" height="150" rx="18" fill="white" stroke="#24292f" stroke-width="3"/>
+<rect x="82" y="174" width="72" height="72" rx="14" fill="#24292f"/><text x="118" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">GH</text>
+<text x="172" y="208" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">GitHub Actions</text>
+<text x="172" y="242" font-family="Arial" font-size="19" fill="#425466">Test Scan Terraform</text>
+<rect x="60" y="380" width="260" height="150" rx="18" fill="white" stroke="#dd344c" stroke-width="3"/>
+<rect x="82" y="404" width="72" height="72" rx="14" fill="#dd344c"/><text x="118" y="450" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">IAM</text>
+<text x="172" y="438" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">OIDC Deploy Role</text>
+<text x="172" y="472" font-family="Arial" font-size="19" fill="#425466">No long lived keys</text>
+<rect x="430" y="150" width="260" height="150" rx="18" fill="white" stroke="#ec7211" stroke-width="3"/>
+<rect x="452" y="174" width="72" height="72" rx="14" fill="#ec7211"/><text x="488" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">ECR</text>
+<text x="542" y="208" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">Amazon ECR</text>
+<text x="542" y="242" font-family="Arial" font-size="19" fill="#425466">Scan on push</text>
+<rect x="430" y="620" width="260" height="150" rx="18" fill="white" stroke="#8c4fff" stroke-width="3"/>
+<rect x="452" y="644" width="72" height="72" rx="14" fill="#8c4fff"/><text x="488" y="690" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">ALB</text>
+<text x="542" y="678" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">Application LB</text>
+<text x="542" y="712" font-family="Arial" font-size="19" fill="#425466">Public subnets</text>
+<rect x="800" y="620" width="300" height="170" rx="18" fill="white" stroke="#ec7211" stroke-width="3"/>
+<rect x="822" y="644" width="72" height="72" rx="14" fill="#ec7211"/><text x="858" y="690" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">ECS</text>
+<text x="912" y="678" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">ECS Fargate</text>
+<text x="912" y="712" font-family="Arial" font-size="19" fill="#425466">Private tasks Express</text>
+<text x="912" y="736" font-family="Arial" font-size="19" fill="#425466">API</text>
+<rect x="1210" y="430" width="270" height="150" rx="18" fill="white" stroke="#3f8624" stroke-width="3"/>
+<rect x="1232" y="454" width="72" height="72" rx="14" fill="#3f8624"/><text x="1268" y="500" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">S3</text>
+<text x="1322" y="488" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">Private S3</text>
+<text x="1322" y="522" font-family="Arial" font-size="19" fill="#425466">Presigned GET 300s</text>
+<rect x="1210" y="640" width="270" height="150" rx="18" fill="white" stroke="#dd344c" stroke-width="3"/>
+<rect x="1232" y="664" width="72" height="72" rx="14" fill="#dd344c"/><text x="1268" y="710" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">SEC</text>
+<text x="1322" y="698" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">Secrets Manager</text>
+<text x="1322" y="732" font-family="Arial" font-size="19" fill="#425466">Loaded at startup</text>
+<rect x="1210" y="150" width="270" height="150" rx="18" fill="white" stroke="#e7157b" stroke-width="3"/>
+<rect x="1232" y="174" width="72" height="72" rx="14" fill="#e7157b"/><text x="1268" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">CW</text>
+<text x="1322" y="208" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">CloudWatch</text>
+<text x="1322" y="242" font-family="Arial" font-size="19" fill="#425466">ALB 5xx alarm</text>
+<rect x="1540" y="150" width="200" height="150" rx="18" fill="white" stroke="#e7157b" stroke-width="3"/>
+<rect x="1562" y="174" width="72" height="72" rx="14" fill="#e7157b"/><text x="1598" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">SNS</text>
+<text x="1652" y="208" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">Amazon SNS</text>
+<text x="1652" y="242" font-family="Arial" font-size="19" fill="#425466">Alarm email</text>
+<rect x="800" y="150" width="300" height="150" rx="18" fill="white" stroke="#dd344c" stroke-width="3"/>
+<rect x="822" y="174" width="72" height="72" rx="14" fill="#dd344c"/><text x="858" y="220" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="white">IAM</text>
+<text x="912" y="208" font-family="Arial" font-size="27" font-weight="700" fill="#172b4d">IAM Roles</text>
+<text x="912" y="242" font-family="Arial" font-size="19" fill="#425466">App Execution Deploy</text>
+<text x="60" y="990" font-family="Arial" font-size="20" fill="#425466">Users reach the ALB. ECS tasks stay private. S3 is never public. Deploy uses short lived OIDC credentials.</text></svg>

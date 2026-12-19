@@ -4,6 +4,10 @@ Infrastructure as code for a small Node.js Express API on AWS, using Terraform a
 
 ## Architecture
 
+![AWS architecture diagram](docs/architecture.png)
+
+Editable source: [docs/architecture.svg](docs/architecture.svg)
+
 - Application Load Balancer in public subnets, HTTP listener, health check on `/health`.
 - ECS Fargate service in private subnets, one task, 0.25 vCPU and 512 MB memory.
 - ECR repository with immutable tags and scan on push.
