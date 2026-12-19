@@ -1,0 +1,6 @@
+aws_region        = "us-east-1"
+environment       = "dev"
+project_name      = "sledge-api"
+container_image   = "123456789012.dkr.ecr.us-east-1.amazonaws.com/sledge-api:latest"
+github_repository = "Adeel450/sledge-devops-task"
+alarm_email       = ""
