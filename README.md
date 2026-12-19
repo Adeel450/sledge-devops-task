@@ -4,7 +4,7 @@ Infrastructure as code for a small Node.js Express API on AWS, using Terraform a
 
 ## Architecture
 
-![AWS architecture diagram](docs/architecture.png)
+![AWS architecture diagram](docs/architecture.svg)
 
 Editable source: [docs/architecture.svg](docs/architecture.svg)
 
